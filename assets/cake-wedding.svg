@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+    <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dceffa"/><stop offset="1" stop-color="#fffafd"/></linearGradient></defs>
+    <rect width="600" height="600" fill="url(#bg)"/>
+    <circle cx="300" cy="285" r="210" fill="#ffffff" opacity=".42"/>
+    <ellipse cx="300" cy="475" rx="205" ry="34" fill="#b9d5e4" opacity=".45"/>
+    <path d="M150 300 Q300 270 450 300 L430 440 Q300 475 170 440Z" fill="#fff" stroke="#86b7d2" stroke-width="5"/>
+    <path d="M150 300 Q300 340 450 300 L450 345 Q300 385 150 345Z" fill="#86b7d2" opacity=".92"/>
+    <path d="M170 360 Q195 395 220 360 T270 360 T320 360 T370 360 T420 360 L430 440 Q300 475 170 440Z" fill="#fff0f6"/>
+    <ellipse cx="300" cy="300" rx="150" ry="40" fill="#fff" stroke="#86b7d2" stroke-width="5"/>
+    <path d="M205 292 Q220 255 245 292 Q270 250 295 292 Q320 250 345 292 Q370 255 395 292" fill="none" stroke="#86b7d2" stroke-width="12" stroke-linecap="round"/>
+    <path d="M225 260 L225 205 M300 255 L300 190 M375 260 L375 205" stroke="#7aa9c4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M225 198 Q210 180 225 160 Q240 180 225 198 M300 183 Q285 165 300 145 Q315 165 300 183 M375 198 Q360 180 375 160 Q390 180 375 198" fill="#f5b84d"/>
+    <g fill="#86b7d2"><circle cx="190" cy="405" r="9"/><circle cx="410" cy="405" r="9"/><circle cx="260" cy="430" r="8"/><circle cx="340" cy="430" r="8"/></g>
+    <text x="300" y="535" text-anchor="middle" fill="#8c637a" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">WEDDING</text>
+    </svg>
