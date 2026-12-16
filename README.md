@@ -1,16 +1,18 @@
-# Pinkies Cake House website
+PINKIES CAKE HOUSE WEBSITE
 
-A lightweight, responsive static website for Pinkies Cake House in Kerugoya, Kenya.
+This folder contains the complete multi-page website:
+- index.html (Home)
+- cakes.html (Our Cakes)
+- gallery.html (Gallery with 10 cake photos)
+- about.html (About)
+- contact.html (Contact)
+- styles.css (shared design and page transitions)
+- assets/ (logo and cake photos)
 
-## Preview locally
-Open `index.html` in a browser.
+To publish with GitHub Pages:
+1. Open your Pinkies-Cake-Shop GitHub repository.
+2. Upload/replace the website files from this folder at the repository root.
+3. Keep the assets folder and all files inside it together.
+4. Commit the changes. GitHub Pages will publish the update.
 
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of your GitHub repository.
-2. In GitHub, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then Save.
-
-The site uses original SVG cake illustrations as temporary artwork. These can be replaced with AI-generated cake photographs later without changing the page layout.
-
-Business details and social links are based on the information supplied for this website.
+The WhatsApp order links use 254717976328.
