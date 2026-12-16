@@ -3,7 +3,7 @@
 @keyframes pageFadeIn {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(25x);
   }
   to {
     opacity: 1;
